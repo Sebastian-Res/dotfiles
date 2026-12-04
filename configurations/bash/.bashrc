@@ -79,6 +79,11 @@ if [ -f ~/.bash_aliases ]; then
     . ~/.bash_aliases
 fi
 
+# for git ps1
+if [ -f ~/.bash_git ]; then
+    source ~/.bash_git
+fi
+
 # enable programmable completion features (you don't need to enable
 # this, if it's already enabled in /etc/bash.bashrc and /etc/profile
 # sources /etc/bash.bashrc).
@@ -89,3 +94,9 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+
+# Add local executables only once, including in nested shells and tmux.
+case ":$PATH:" in
+    *":$HOME/.local/bin:"*) ;;
+    *) export PATH="${PATH:+$PATH:}$HOME/.local/bin" ;;
+esac
