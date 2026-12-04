@@ -40,3 +40,7 @@ map("n", "<leader>dtl", ":DiagnosticVirtualLinesToggle<CR>", { desc = "Toggle Vi
 map("n", "<leader>criw", '"_ciw<ESC>p', { desc = "Change (replace) inner word" })
 -- replaces the line under the cursor without copying what was removed
 map("n", "<leader>crcl", '"_dd<ESC><S-p>', { desc = "Change (replace) complete line" })
+
+-- Typst
+map("n", "<leader>tp", "<cmd>TypstPreviewToggle<CR>", { desc = "Toggle Typst preview"})
+map("n", "<leader>tep", "<cmd>LspTinymistExportPdf<CR>", { desc = "Export typst as PDF"})
