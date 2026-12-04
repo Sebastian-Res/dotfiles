@@ -6,14 +6,6 @@
 - **Bash**
 - **Kitty**
 
-## 🚀 Installation Scripts
-> ⚠️ Scripts are WIP
-- **Homebrew**
-- **Kitty** (parital)
-- **Nvim** *(coming soon)*
-- **Tmux** *(coming soon)*
-- **TPM (Tmux Plugin Manager)** *(coming soon)*
-
 ## 📋 Requirements
 - **Nvim** - [Install Guide](https://neovim.io/doc/install/)
     - Requires **tree-sitter-cli**
